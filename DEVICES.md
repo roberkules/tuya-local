@@ -4,6 +4,7 @@
 
 - Advanced Fires 1500 electric fireplace
 - Amantii Bespoke R1-2-AP1 and TRD Lumina fireplaces
+- Amberglo Media Wall fireplace
 - AMOS CY-B06ERW oil radiator
 - Andersson GSH heater
 - Arlec 2200W and 2400W panel heaters, CEH243HA ceramic heater
@@ -495,6 +496,7 @@
 - TMWF02 fan controller
 - Treatlife DS02-F fan switch
 - Treatlife DS03 fan with dimmable light
+- Vantes Fresh Air Display ventilation
 - Varin CFWI50 RGBCW ceiling fan
 - Varin VA-E003 and VA-002 ceiling fans with light
 - Vivohome AirBoost Louver Series register booster fan
@@ -648,7 +650,7 @@
 
 - Asakuki aroma diffuser with light (newer devices seem to require the Dituo config below)
 - Cadance ultrasonic aroma diffuser with light and music playback
-- Calex V2 aroma diffuser
+- Calex V2 and Flame aroma diffusers
 - Delixing KCL-1802A-M aroma diffuser
 - Dituo DT-1522-YN aroma diffuser
 - Etersky aroma diffuser with light
@@ -697,6 +699,7 @@
 - Korex AX-WF306N smart kettle
 - Leoffen LFIM6000 ice cube maker
 - Mowe MW278I induction hob
+- Mowe Slim range hood
 - Recteq RT-700, RT-800 Deck Boss, RT-1250, RT-B380X grills
 - Rohnson R-2858 SmartChef XL soft cooking air fryer
 - Setti+ KT950W smart kettle
